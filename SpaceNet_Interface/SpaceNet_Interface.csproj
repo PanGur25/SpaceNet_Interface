@@ -1,0 +1,419 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{2C1AC3D5-B261-4B02-8FED-DFD263516347}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SpacerUnion</RootNamespace>
+    <AssemblyName>SpaceNet_Interface</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile>
+    </TargetFrameworkProfile>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+    <Optimize>false</Optimize>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <WarningLevel>0</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <Optimize>true</Optimize>
+    <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>SpaceNet %28C%29.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup>
+    <DllExportIdent>1B284176-5712-455A-A8F7-503ECC22028F</DllExportIdent>
+    <DllExportMetaLibName>DllExport.dll</DllExportMetaLibName>
+    <DllExportNamespace>System.Runtime.InteropServices</DllExportNamespace>
+    <DllExportDDNSCecil>true</DllExportDDNSCecil>
+    <PlatformTarget>x86</PlatformTarget>
+    <DllExportOrdinalsBase>1</DllExportOrdinalsBase>
+    <DllExportGenExpLib>false</DllExportGenExpLib>
+    <DllExportOurILAsm>false</DllExportOurILAsm>
+    <DllExportSysObjRebase>false</DllExportSysObjRebase>
+    <DllExportLeaveIntermediateFiles>false</DllExportLeaveIntermediateFiles>
+    <DllExportTimeout>30000</DllExportTimeout>
+    <DllExportPeCheck>2</DllExportPeCheck>
+    <DllExportPatches>0</DllExportPatches>
+    <DllExportPreProcType>0</DllExportPreProcType>
+    <DllExportPostProcType>0</DllExportPostProcType>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xaml" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+    <Reference Include="UIAutomationProvider" />
+    <Reference Include="WindowsBase" />
+    <Reference Include="WindowsFormsIntegration" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Common\CameraKeyEntry.cs" />
+    <Compile Include="Common\ErrorReport.cs" />
+    <Compile Include="Common\Exports.cs" />
+    <Compile Include="Common\Extended\DBufPanel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Common\Imports.cs" />
+    <Compile Include="Common\Imports_Interchange.cs" />
+    <Compile Include="Common\KeyFormInit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Common\Localizator.cs" />
+    <Compile Include="Common\LocalizedStrings.cs" />
+    <Compile Include="Common\Macros.cs" />
+    <Compile Include="Common\Theme.cs" />
+    <Compile Include="Common\ThemeApplier.cs" />
+    <Compile Include="Common\DarkToolStripRenderer.cs" />
+    <Compile Include="Common\ScreenUtils.cs" />
+    <Compile Include="Common\PFX_Editor\PFXEditorWin_Utils.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Common\QuickVobsManager.cs" />
+    <Compile Include="Common\TriggerEntry.cs" />
+    <Compile Include="Common\VobCatalogEntry.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\CameraCoords.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\CameraCoords.Designer.cs">
+      <DependentUpon>CameraCoords.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\CompileWorldWin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\CompileWorldWin.Designer.cs">
+      <DependentUpon>CompileWorldWin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Common\ConsoleEx.cs" />
+    <Compile Include="Windows\ConfirmForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\ConfirmForm.Designer.cs">
+      <DependentUpon>ConfirmForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\GrassWin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\GrassWin.Designer.cs">
+      <DependentUpon>GrassWin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\KeysForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\KeysForm.Designer.cs">
+      <DependentUpon>KeysForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\LoadingForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\LoadingForm.Designer.cs">
+      <DependentUpon>LoadingForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\MacrosForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\MacrosForm.Designer.cs">
+      <DependentUpon>MacrosForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\MaterialFilterForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\MaterialFilterForm.Designer.cs">
+      <DependentUpon>MaterialFilterForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\ObjTree.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\ObjTree.Designer.cs">
+      <DependentUpon>ObjTree.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\ObjectsWin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\ObjectsWin.Designer.cs">
+      <DependentUpon>ObjectsWin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\PFXEditorWin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\PFXEditorWin.Designer.cs">
+      <DependentUpon>PFXEditorWin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\RenameForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\RenameForm.Designer.cs">
+      <DependentUpon>RenameForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\SearchErrorsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\SearchErrorsForm.Designer.cs">
+      <DependentUpon>SearchErrorsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\SettingsMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\SettingsMain.Catalog.cs">
+      <DependentUpon>SettingsMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\SettingsMain.Designer.cs">
+      <DependentUpon>SettingsMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\SoundWin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\SoundWin.Designer.cs">
+      <DependentUpon>SoundWin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Common\TreeEntry.cs" />
+    <Compile Include="Common\SpaceNet.cs" />
+    <Compile Include="Windows\CompileLightWin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\CompileLightWin.Designer.cs">
+      <DependentUpon>CompileLightWin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\InfoWin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\InfoWin.Designer.cs">
+      <DependentUpon>InfoWin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\GroupSelectionForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\MainForm.Designer.cs">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\UVReporterForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\UVReporterForm.Designer.cs">
+      <DependentUpon>UVReporterForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\VobCatalog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\VobCatalog.Designer.cs">
+      <DependentUpon>VobCatalog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\VobCatalogMoveForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\VobCatalogMoveForm.Designer.cs">
+      <DependentUpon>VobCatalogMoveForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\VobCatalogPropsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\VobCatalogPropsForm.Designer.cs">
+      <DependentUpon>VobCatalogPropsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\VobListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\VobListForm.Designer.cs">
+      <DependentUpon>VobListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Common\CProperty.cs" />
+    <Compile Include="Windows\PropertiesWin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\PropertiesWin.Designer.cs">
+      <DependentUpon>PropertiesWin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Common\Utils.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Windows\CameraCoords.resx">
+      <DependentUpon>CameraCoords.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\CompileLightWin.resx">
+      <DependentUpon>CompileLightWin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\CompileWorldWin.resx">
+      <DependentUpon>CompileWorldWin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\ConfirmForm.resx">
+      <DependentUpon>ConfirmForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\GrassWin.resx">
+      <DependentUpon>GrassWin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\InfoWin.resx">
+      <DependentUpon>InfoWin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\KeysForm.resx">
+      <DependentUpon>KeysForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\LoadingForm.resx">
+      <DependentUpon>LoadingForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\MacrosForm.resx">
+      <DependentUpon>MacrosForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\MaterialFilterForm.resx">
+      <DependentUpon>MaterialFilterForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\ObjTree.resx">
+      <DependentUpon>ObjTree.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\ObjectsWin.resx">
+      <DependentUpon>ObjectsWin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\MainForm.resx">
+      <DependentUpon>MainForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\PFXEditorWin.resx">
+      <DependentUpon>PFXEditorWin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\PropertiesWin.resx">
+      <DependentUpon>PropertiesWin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\RenameForm.resx">
+      <DependentUpon>RenameForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\SearchErrorsForm.resx">
+      <DependentUpon>SearchErrorsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\SettingsMain.resx">
+      <DependentUpon>SettingsMain.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\SoundWin.resx">
+      <DependentUpon>SoundWin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\UVReporterForm.resx">
+      <DependentUpon>UVReporterForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\VobCatalog.resx">
+      <DependentUpon>VobCatalog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\VobCatalogMoveForm.resx">
+      <DependentUpon>VobCatalogMoveForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\VobCatalogPropsForm.resx">
+      <DependentUpon>VobCatalogPropsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\VobListForm.resx">
+      <DependentUpon>VobListForm.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Pictures\реклама.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Pictures\GothicVisualTemplate.jpg" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <Content Include="SpaceNet %28C%29.ico" />
+    <None Include="Resources\TEX_NOT_FOUND_V5.png" />
+    <None Include="Resources\png-transparent-yellow-simple-star-yellow-simple-stars.png" />
+    <None Include="Resources\v-ozhidanii-otveta_63203298_orig_.jpeg" />
+    <None Include="Resources\uk-flag.png" />
+    <None Include="Resources\usa.png" />
+    <None Include="Resources\s1200.png" />
+    <None Include="Resources\Pictures\b8e50283001faab2208a3574ce750878.jpg" />
+    <None Include="Resources\Pictures\jab.png" />
+    <None Include="Resources\i.jpg" />
+    <None Include="Resources\i %281%29.jpg" />
+    <None Include="Resources\flag-of-germany-flag-of-finland-flag-of-latvia-flag-of-iceland-flag-thumbnail.jpg" />
+    <None Include="Resources\440px-Flag_of_Germany.svg.png" />
+    <None Include="Resources\cl_pols.png" />
+    <None Include="Resources\1920px-Flag_of_Poland.svg.png" />
+    <None Include="Resources\132.png" />
+    <None Include="Resources\320x0w.jpg" />
+    <None Include="Resources\exclamation-mark-300x300.png" />
+    <None Include="Resources\kisspng-triangle-yellow-pattern-yellow-star-image-5a888e623d59a6.0193086215188987862513.jpg" />
+    <None Include="Resources\nograssPic.png" />
+    <Content Include="Resources\Pictures\Letter_S_red_34876.ico" />
+    <None Include="Resources\Pictures\Loading.png" />
+    <None Include="Resources\Pictures\Spinner-0.5s-137px.gif" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <ImportGroup Label=".NET DllExport">
+    <Import Project="$(SolutionDir)packages\DllExport.1.7.4\tools\net.r_eg.DllExport.targets" Condition="Exists($([MSBuild]::Escape('$(SolutionDir)packages\DllExport.1.7.4\tools\net.r_eg.DllExport.targets')))" Label="8337224c9ad9e356" />
+  </ImportGroup>
+  <Target Name="DllExportRestorePkg" BeforeTargets="PrepareForBuild">
+    <Error Condition="!Exists('$(SolutionDir)DllExport.bat')" Text="DllExport.bat is not found. Path: '$(SolutionDir)' - https://github.com/3F/DllExport" />
+    <Exec Condition="('$(DllExportModImported)' != 'true' Or !Exists('$(SolutionDir)packages\DllExport.1.7.4\tools\net.r_eg.DllExport.targets') Or !Exists('$(SolutionDir)packages\DllExport.1.7.4\gcache\metalib\$(DllExportNamespace)\$(DllExportMetaLibName)')) And Exists('$(SolutionDir)DllExport.bat')" Command=".\DllExport.bat  -action Restore" WorkingDirectory="$(SolutionDir)" />
+    <MSBuild Condition="'$(DllExportModImported)' != 'true'" Projects="$(SolutionDir)packages\DllExport.1.7.4\tools\net.r_eg.DllExport.targets" Targets="DllExportMetaXBaseTarget" Properties="TargetFramework=$(TargetFramework)">
+      <Output TaskParameter="TargetOutputs" PropertyName="DllExportMetaXBase" />
+    </MSBuild>
+    <ItemGroup>
+      <Reference Include="DllExport, PublicKeyToken=8337224c9ad9e356">
+        <HintPath>$(SolutionDir)packages\DllExport.1.7.4\gcache\$(DllExportMetaXBase)\$(DllExportNamespace)\$(DllExportMetaLibName)</HintPath>
+        <Private>False</Private>
+        <SpecificVersion>False</SpecificVersion>
+      </Reference>
+    </ItemGroup>
+  </Target>
+  <Target Name="DllExportRPkgDynamicImport" BeforeTargets="PostBuildEvent" DependsOnTargets="GetFrameworkPaths" Condition="'$(DllExportModImported)' != 'true' And '$(DllExportRPkgDyn)' != 'false'">
+    <MSBuild BuildInParallel="true" UseResultsCache="true" Projects="$(MSBuildProjectFullPath)" Properties="DllExportRPkgDyn=true" Targets="Build" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
