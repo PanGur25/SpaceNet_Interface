@@ -47,6 +47,11 @@ tests\run-interface-selection-tests.cmd
 
 The .NET Framework 4.0 reference assemblies are needed. If they are not in the standard folder, set `NET40_REFERENCE_PATH`.
 
+## Origins
+
+Based on [SpacerNET_Interface](https://github.com/postm1/SpacerNET_Interface) by Liker.
+The group selection comes from the [fork](https://github.com/Bezimienny111/SpacerNET_Interface) by Bezimienny111.
+
 ## License
 
 [MIT](LICENSE.md)
